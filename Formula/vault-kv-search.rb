@@ -1,8 +1,8 @@
 class VaultKvSearch < Formula
   desc "Recursively search secrets in HashiCorp Vault KV stores"
   homepage "https://github.com/xbglowx/vault-kv-search"
-  url "https://github.com/xbglowx/vault-kv-search/archive/refs/tags/v0.7.2.tar.gz"
-  sha256 "31b9df2554e8318535d206f9d60d1553a035ba6d49fe1454c6370757b1992b85"
+  url "https://github.com/xbglowx/vault-kv-search/archive/refs/tags/v0.7.3.tar.gz"
+  sha256 "6fc1c337545931b2c92c220eaa5d5d5eff563ab03c2f3ed493d5fa6ca95e767a"
   license "MPL-2.0"
 
   depends_on "go" => :build
